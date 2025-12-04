@@ -1,7 +1,7 @@
 # 📋 PROJECT PLAN: Telegram Mini App Task Manager
 
 ## 🎯 Обзор проекта
-
+fff
 **Название:** Task Manager Mini App  
 **Платформа:** Telegram Mini App (WebApp)  
 **Технологии:** Vanilla JavaScript, CSS3, HTML5  
